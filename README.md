@@ -1,8 +1,8 @@
-# 🧾 Invoice-to-JSON Data Extractor & Validator
+﻿# 🧾 Invoice-to-JSON Data Extractor & Validator
 
 An Accounts Payable automation tool that parses invoices locally (PDF, PNG, JPG, TXT, or pasted text), extracts structured fields into a strict Pydantic JSON schema using Gemini, runs deterministic rule-based validation to flag arithmetic/date/missing-field errors, and provides a side-by-side human-in-the-loop review UI with inline editing and CSV export.
 
-**Live App:** `<PASTE_YOUR_STREAMLIT_CLOUD_URL_HERE>`
+**Live App:** [https://invoice-extractor-56vppeau74fxhaqx7pjpn6.streamlit.app](https://invoice-extractor-56vppeau74fxhaqx7pjpn6.streamlit.app)
 
 ---
 
@@ -51,9 +51,7 @@ Upload (PDF/PNG/JPG/TXT) or Paste Text
         ▼
 [4] Side-by-Side Review UI (app.py)
     • Original document beside extracted fields, mismatch alerts, inline editing with instant re-validation, and CSV export
-
-
-    ```
+```
 
 ### Why This Tech Stack?
 * **Python 3.10+:** Native ecosystem for GenAI SDKs, PDF/image parsing, `pandas` CSV export, and required for Pydantic v2.
@@ -73,11 +71,23 @@ Upload (PDF/PNG/JPG/TXT) or Paste Text
 ## Local Setup & Commands
 
 ```bash
-git clone [https://github.com/Shreekunj27/invoice-extractor.git](https://github.com/Shreekunj27/invoice-extractor.git)
+# 1. Clone and enter repo
+git clone https://github.com/Shreekunj27/invoice-extractor.git
 cd invoice-extractor
+
+# 2. Create virtual environment and install dependencies
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+
+# 3. Configure environment variables
 cp .env.example .env
+# Add your GEMINI_API_KEY inside .env
+
+# 4. (Optional) Regenerate 15 sample invoices & run benchmark
+python scripts/generate_samples.py
+python scripts/evaluate.py
+
+# 5. Launch the web app
 streamlit run app.py
 ```
