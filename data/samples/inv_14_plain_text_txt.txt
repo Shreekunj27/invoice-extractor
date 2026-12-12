@@ -1,0 +1,13 @@
+From: Billing Dept - GreenLeaf Catering
+Subject: Invoice for Recent Order
+
+Vendor: GreenLeaf Catering
+Invoice #: GL-441
+Invoice Date: 2026-12-04
+
+Items:
+- Team Lunch Boxes x 15 (@ 12.00) = 180.00
+- Beverage Crate x 2 (@ 20.00) = 40.00
+
+Tax: 11.00
+Grand Total: 231.00

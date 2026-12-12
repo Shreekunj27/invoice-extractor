@@ -1,0 +1,402 @@
+[
+  {
+    "filename": "inv_01_corporate_pdf_err.pdf",
+    "layout": "corporate_pdf",
+    "expected_issues": [
+      "sum_mismatch"
+    ],
+    "ground_truth": {
+      "vendor": "ACME Supplies",
+      "invoice_number": "INV-2041",
+      "date": "2026-11-18",
+      "line_items": [
+        {
+          "description": "Widgets",
+          "quantity": 4,
+          "unit_price": 10.0,
+          "amount": 40.0
+        },
+        {
+          "description": "Cables",
+          "quantity": 2,
+          "unit_price": 7.5,
+          "amount": 15.0
+        }
+      ],
+      "tax": 5.5,
+      "total": 62.0
+    }
+  },
+  {
+    "filename": "inv_02_corporate_pdf.pdf",
+    "layout": "corporate_pdf",
+    "expected_issues": [],
+    "ground_truth": {
+      "vendor": "Apex Cloud Services",
+      "invoice_number": "INV-2042",
+      "date": "2026-11-20",
+      "line_items": [
+        {
+          "description": "Compute Cluster (Hours)",
+          "quantity": 10,
+          "unit_price": 12.5,
+          "amount": 125.0
+        },
+        {
+          "description": "Object Storage TB",
+          "quantity": 2,
+          "unit_price": 25.0,
+          "amount": 50.0
+        }
+      ],
+      "tax": 17.5,
+      "total": 192.5
+    }
+  },
+  {
+    "filename": "inv_03_corporate_pdf.pdf",
+    "layout": "corporate_pdf",
+    "expected_issues": [],
+    "ground_truth": {
+      "vendor": "Vanguard Office Depot",
+      "invoice_number": "INV-2043",
+      "date": "2026-11-22",
+      "line_items": [
+        {
+          "description": "Ergonomic Chair",
+          "quantity": 2,
+          "unit_price": 180.0,
+          "amount": 360.0
+        },
+        {
+          "description": "Desk Lamp",
+          "quantity": 3,
+          "unit_price": 30.0,
+          "amount": 90.0
+        },
+        {
+          "description": "A4 Paper Ream",
+          "quantity": 5,
+          "unit_price": 6.0,
+          "amount": 30.0
+        }
+      ],
+      "tax": 48.0,
+      "total": 528.0
+    }
+  },
+  {
+    "filename": "inv_04_minimalist_pdf.pdf",
+    "layout": "minimalist_pdf",
+    "expected_issues": [],
+    "ground_truth": {
+      "vendor": "Nordic Design Studio",
+      "invoice_number": "ND-881",
+      "date": "2026-10-05",
+      "line_items": [
+        {
+          "description": "UI Wireframe Package",
+          "quantity": 1,
+          "unit_price": 450.0,
+          "amount": 450.0
+        },
+        {
+          "description": "Brand Icon Set",
+          "quantity": 1,
+          "unit_price": 150.0,
+          "amount": 150.0
+        }
+      ],
+      "tax": 60.0,
+      "total": 660.0
+    }
+  },
+  {
+    "filename": "inv_05_minimalist_pdf_err.pdf",
+    "layout": "minimalist_pdf",
+    "expected_issues": [
+      "sum_mismatch"
+    ],
+    "ground_truth": {
+      "vendor": "PixelCraft Labs",
+      "invoice_number": "PC-309",
+      "date": "2026-10-14",
+      "line_items": [
+        {
+          "description": "Landing Page Audit",
+          "quantity": 1,
+          "unit_price": 200.0,
+          "amount": 200.0
+        },
+        {
+          "description": "SEO Technical Fix",
+          "quantity": 2,
+          "unit_price": 75.0,
+          "amount": 150.0
+        }
+      ],
+      "tax": 35.0,
+      "total": 400.0
+    }
+  },
+  {
+    "filename": "inv_06_minimalist_pdf.pdf",
+    "layout": "minimalist_pdf",
+    "expected_issues": [],
+    "ground_truth": {
+      "vendor": "BrightPath Consulting",
+      "invoice_number": "BP-112",
+      "date": "2026-10-29",
+      "line_items": [
+        {
+          "description": "Security Review",
+          "quantity": 4,
+          "unit_price": 100.0,
+          "amount": 400.0
+        }
+      ],
+      "tax": 40.0,
+      "total": 440.0
+    }
+  },
+  {
+    "filename": "inv_07_thermal_receipt_png.png",
+    "layout": "thermal_receipt_png",
+    "expected_issues": [],
+    "ground_truth": {
+      "vendor": "Metro Hardware Mart",
+      "invoice_number": "RCP-501",
+      "date": "2026-11-01",
+      "line_items": [
+        {
+          "description": "HDMI Cable 2m",
+          "quantity": 2,
+          "unit_price": 12.0,
+          "amount": 24.0
+        },
+        {
+          "description": "Surge Protector",
+          "quantity": 1,
+          "unit_price": 22.0,
+          "amount": 22.0
+        }
+      ],
+      "tax": 4.6,
+      "total": 50.6
+    }
+  },
+  {
+    "filename": "inv_08_thermal_receipt_png.png",
+    "layout": "thermal_receipt_png",
+    "expected_issues": [],
+    "ground_truth": {
+      "vendor": "City Bean Roasters",
+      "invoice_number": "RCP-502",
+      "date": "2026-11-03",
+      "line_items": [
+        {
+          "description": "Espresso Beans 1kg",
+          "quantity": 2,
+          "unit_price": 18.0,
+          "amount": 36.0
+        },
+        {
+          "description": "Paper Filters Pack",
+          "quantity": 3,
+          "unit_price": 4.0,
+          "amount": 12.0
+        }
+      ],
+      "tax": 2.4,
+      "total": 50.4
+    }
+  },
+  {
+    "filename": "inv_09_thermal_receipt_png_err.png",
+    "layout": "thermal_receipt_png",
+    "expected_issues": [
+      "sum_mismatch"
+    ],
+    "ground_truth": {
+      "vendor": "QuickPrint Express",
+      "invoice_number": "RCP-503",
+      "date": "2026-11-07",
+      "line_items": [
+        {
+          "description": "Color Brochures",
+          "quantity": 50,
+          "unit_price": 0.5,
+          "amount": 25.0
+        },
+        {
+          "description": "Spiral Binding",
+          "quantity": 5,
+          "unit_price": 3.0,
+          "amount": 15.0
+        }
+      ],
+      "tax": 4.0,
+      "total": 49.0
+    }
+  },
+  {
+    "filename": "inv_10_freelancer_bill_png.png",
+    "layout": "freelancer_bill_png",
+    "expected_issues": [],
+    "ground_truth": {
+      "vendor": "Karan Mehta Analytics",
+      "invoice_number": "KM-2026-01",
+      "date": "2026-09-15",
+      "line_items": [
+        {
+          "description": "SQL Pipeline Setup",
+          "quantity": 5,
+          "unit_price": 60.0,
+          "amount": 300.0
+        },
+        {
+          "description": "Dashboard QA",
+          "quantity": 2,
+          "unit_price": 50.0,
+          "amount": 100.0
+        }
+      ],
+      "tax": 20.0,
+      "total": 420.0
+    }
+  },
+  {
+    "filename": "inv_11_freelancer_bill_png.png",
+    "layout": "freelancer_bill_png",
+    "expected_issues": [],
+    "ground_truth": {
+      "vendor": "Elena Rostova Copywriting",
+      "invoice_number": "ER-2026-09",
+      "date": "2026-09-21",
+      "line_items": [
+        {
+          "description": "Product Case Study",
+          "quantity": 2,
+          "unit_price": 120.0,
+          "amount": 240.0
+        },
+        {
+          "description": "Release Notes",
+          "quantity": 1,
+          "unit_price": 80.0,
+          "amount": 80.0
+        }
+      ],
+      "tax": 16.0,
+      "total": 336.0
+    }
+  },
+  {
+    "filename": "inv_12_freelancer_bill_png.png",
+    "layout": "freelancer_bill_png",
+    "expected_issues": [],
+    "ground_truth": {
+      "vendor": "DevForge Contractors",
+      "invoice_number": "DF-774",
+      "date": "2026-09-28",
+      "line_items": [
+        {
+          "description": "API Integration",
+          "quantity": 6,
+          "unit_price": 85.0,
+          "amount": 510.0
+        },
+        {
+          "description": "Unit Test Suite",
+          "quantity": 3,
+          "unit_price": 70.0,
+          "amount": 210.0
+        }
+      ],
+      "tax": 72.0,
+      "total": 792.0
+    }
+  },
+  {
+    "filename": "inv_13_plain_text_txt_err.txt",
+    "layout": "plain_text_txt",
+    "expected_issues": [
+      "sum_mismatch"
+    ],
+    "ground_truth": {
+      "vendor": "SwiftLogistics Freight",
+      "invoice_number": "SL-9012",
+      "date": "2026-12-01",
+      "line_items": [
+        {
+          "description": "Express Pallet Delivery",
+          "quantity": 2,
+          "unit_price": 95.0,
+          "amount": 190.0
+        },
+        {
+          "description": "Fuel Surcharge",
+          "quantity": 1,
+          "unit_price": 25.0,
+          "amount": 25.0
+        }
+      ],
+      "tax": 15.0,
+      "total": 245.0
+    }
+  },
+  {
+    "filename": "inv_14_plain_text_txt.txt",
+    "layout": "plain_text_txt",
+    "expected_issues": [],
+    "ground_truth": {
+      "vendor": "GreenLeaf Catering",
+      "invoice_number": "GL-441",
+      "date": "2026-12-04",
+      "line_items": [
+        {
+          "description": "Team Lunch Boxes",
+          "quantity": 15,
+          "unit_price": 12.0,
+          "amount": 180.0
+        },
+        {
+          "description": "Beverage Crate",
+          "quantity": 2,
+          "unit_price": 20.0,
+          "amount": 40.0
+        }
+      ],
+      "tax": 11.0,
+      "total": 231.0
+    }
+  },
+  {
+    "filename": "inv_15_plain_text_txt_err.txt",
+    "layout": "plain_text_txt",
+    "expected_issues": [
+      "missing_field"
+    ],
+    "ground_truth": {
+      "vendor": "Local IT Repair Hub",
+      "invoice_number": null,
+      "date": "2026-12-08",
+      "line_items": [
+        {
+          "description": "SSD Upgrade 512GB",
+          "quantity": 1,
+          "unit_price": 75.0,
+          "amount": 75.0
+        },
+        {
+          "description": "OS Reinstall Labor",
+          "quantity": 1,
+          "unit_price": 35.0,
+          "amount": 35.0
+        }
+      ],
+      "tax": 11.0,
+      "total": 121.0
+    }
+  }
+]

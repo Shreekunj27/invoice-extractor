@@ -1,0 +1,13 @@
+From: Billing Dept - SwiftLogistics Freight
+Subject: Invoice for Recent Order
+
+Vendor: SwiftLogistics Freight
+Invoice #: SL-9012
+Invoice Date: 2026-12-01
+
+Items:
+- Express Pallet Delivery x 2 (@ 95.00) = 190.00
+- Fuel Surcharge x 1 (@ 25.00) = 25.00
+
+Tax: 15.00
+Grand Total: 245.00

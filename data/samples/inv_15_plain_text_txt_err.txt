@@ -1,0 +1,12 @@
+From: Billing Dept - Local IT Repair Hub
+Subject: Invoice for Recent Order
+
+Vendor: Local IT Repair Hub
+Invoice Date: 2026-12-08
+
+Items:
+- SSD Upgrade 512GB x 1 (@ 75.00) = 75.00
+- OS Reinstall Labor x 1 (@ 35.00) = 35.00
+
+Tax: 11.00
+Grand Total: 121.00
